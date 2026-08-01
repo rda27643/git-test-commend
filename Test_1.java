@@ -6,4 +6,7 @@ public class Test_1 {
     static void setNAme(String name){
         String nameP = name;
     }
+    static boolean register(){
+        return true;
+    }
 }
