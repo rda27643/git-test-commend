@@ -9,4 +9,7 @@ public class Test_1 {
     static boolean register(){
         return true;
     }
+    static String getName(){
+        return "";
+    }
 }
