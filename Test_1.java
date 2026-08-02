@@ -12,4 +12,7 @@ public class Test_1 {
     static String getName(){
         return "";
     }
+    static boolean addName(String name){
+        return true;
+    }
 }
