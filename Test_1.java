@@ -15,4 +15,7 @@ public class Test_1 {
     static boolean addName(String name){
         return true;
     }
+    static void setName(String name){
+        
+    }
 }
