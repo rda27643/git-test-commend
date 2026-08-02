@@ -130,14 +130,6 @@ Legend:
 
 ---
 
-## 💡 Notes
-
-This repository will continue to evolve as I learn more about Git and GitHub.
-
-New commands, examples, notes, and best practices will be added regularly.
-
----
-
 ## 📚 Resources
 
 - Git Official Documentation
